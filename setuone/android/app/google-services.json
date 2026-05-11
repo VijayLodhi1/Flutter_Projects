@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407985969214",
+    "project_id": "setuone-bfef3",
+    "storage_bucket": "setuone-bfef3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407985969214:android:6ae3da8efd7b00cdab996f",
+        "android_client_info": {
+          "package_name": "in.vl.setuone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgCAr71bcuG1ha4BHYQwDI0CXskBw0n98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
